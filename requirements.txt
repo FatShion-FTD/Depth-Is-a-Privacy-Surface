@@ -1,0 +1,16 @@
+# Core dependencies (tested with Python 3.11, PyTorch 2.6.0, Transformers 4.54.1)
+torch>=2.4,<2.7
+transformers>=4.54.0,<4.56.0
+accelerate>=1.0
+datasets>=3.0
+peft>=0.12
+scikit-learn>=1.4
+scipy>=1.11
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.8
+tqdm>=4.66
+pytest>=8.0
+
+# Optional upstream dependency required for Parcae-1.3B and BeNice-1.3B adapters:
+# pip install "git+https://github.com/sandyresearch/parcae.git@4b86c2a34f6e8ca40d2f5e0bd3fc7925bf3db062"

@@ -1,7 +1,5 @@
 # Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models
 
-Anonymous code release accompanying the submission *"Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models"*.
-
 Looped language models scale test-time computation by iterating a weight-tied recurrent core across steps and decoding every iteration through a shared output head, with optional early exit on easier tokens. Because each loop step emits a native next-token distribution, recurrent depth forms an exposed privacy surface across membership auditing (RQ1), machine unlearning (RQ2), and inference-time refusal (RQ3).
 
 This repository provides:
@@ -106,14 +104,3 @@ See [REPRODUCE.md](REPRODUCE.md) for the exact table/figure mapping, pinned mode
 ## Data and Ethics Note
 
 HuggingFace datasets (`locuslab/TOFU`, `LLM-PBE/enron-email`, `coastalcph/lex_glue`, `LibrAI/do-not-answer`, `Paul/XSTest`, and `JailbreakBench/JBB-Behaviors`) download automatically at runtime via `datasets`, and `reproduce/run_rq3_halting.sh` clones the public ConfAIde benchmark (`tier_3.txt`) from its pinned upstream repository. This release contains source code only and distributes zero private email excerpts, memorized personal strings, or raw model checkpoints.
-
-## Citation
-
-```bibtex
-@inproceedings{anonymous2026depthprivacy,
-  title     = {Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models},
-  author    = {Anonymous Authors},
-  booktitle = {Under Review},
-  year      = {2026}
-}
-```
